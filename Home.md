@@ -29,7 +29,7 @@ Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä tauluk
 
 | Suomi | Englanti | Symboli sekä näppäinkomento |
 |---|---|---|
-Kaarisulkeet | Arch brackets | `()`-merkki
-Hakasulkeet | Square brackets | `[]`-merkki
-Aaltosulkeet | Braces | `{}`-merkki
-Kulmasulkeet | Angle brackets | `〈 〉`-merkki
+Kaarisulkeet | Arch brackets | `()` `VAIHTO` + `8` ja `VAIHTO` + `9`
+Hakasulkeet | Square brackets | `[]` `ALT GR`+ `8` ja `ALT GR` + `9`
+Aaltosulkeet | Braces | `{}` `ALT GR` + `7` ja `ALT GR` + `0`
+Kulmasulkeet | Angle brackets | `〈 〉` `<>` `<` ja `VAIHTO` + `<`
