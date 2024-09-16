@@ -39,4 +39,4 @@ Kulmasulkeet | Angle brackets | `〈 〉` `<>` `<` ja `VAIHTO` + `<`
 ## Ala- ja yläindeksit
 Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaseksi ´<sup> indeksi </sup>`avulla. Alaindeksi (subscritp) taas tehdään `<sub> indeksi </sub> merkinäll'.
 
-Esimerkiksi neliömetri on m>sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
+Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
