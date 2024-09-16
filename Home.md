@@ -30,6 +30,6 @@ Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä tauluk
 | Suomi | Englanti | Symboli sekä näppäinkomento |
 |---|---|---|
 Kaarisulkeet | Arch brackets | `()`-merkki
-Hakasulkeet | Square brackets | `[]^-merkki
+Hakasulkeet | Square brackets | `[]`-merkki
 Aaltosulkeet | Braces | `{}`-merkki
 Kulmasulkeet | Angle brackets | `〈 〉`-merkki
