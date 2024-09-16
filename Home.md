@@ -33,3 +33,10 @@ Kaarisulkeet | Arch brackets | `()` `VAIHTO` + `8` ja `VAIHTO` + `9`
 Hakasulkeet | Square brackets | `[]` `ALT GR`+ `8` ja `ALT GR` + `9`
 Aaltosulkeet | Braces | `{}` `ALT GR` + `7` ja `ALT GR` + `0`
 Kulmasulkeet | Angle brackets | `〈 〉` `<>` `<` ja `VAIHTO` + `<`
+
+> :warning: Githubin markdown ei tue ylä ja alaindesksejä normaalilla tavalla, vaan joudumme käyttämään **html**-tageja niiden tekemiseen.
+
+## Ala- ja yläindeksit
+Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaseksi ´<sup> indeksi </sup>`avulla. Alaindeksi (subscritp) taas tehdään `<sub> indeksi </sub> merkinäll'.
+
+Esimerkiksi neliömetri on m>sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
