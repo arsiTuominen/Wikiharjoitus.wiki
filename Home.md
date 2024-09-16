@@ -1,0 +1,35 @@
+# Markdown-kieli
+**Markdown** on sivunkuvauskieli, jolla tuotetaan erilaisia dokumentteja. Useimmat nykyaikaiset Web-palvelimet tukevat **html**:n lisäksi myös `.md`-tiedostoja.
+
+## Koodikatkelmat
+Koodikatkelmille eli snippeteille on oma merkintä, jota ei löydy painikkeista. Se tehdään kolmella `-merkillä.
+
+```python
+
+```
+## Taulukot
+Taulukot luodaan pystyviivojen `|` ja tavuviivojen `-` avulla. Seuraavassa esimerkissä on kolme sarakkeen taulukko:
+
+| Englanti | Suomi | Käyttötarkoitus |
+|---|---|---|
+Shift | Vaihto | Iso kirjain tai näppäinhatun ylempi merkki
+Backspace | Askelpalautin | poistaa kirjaimen kursorin vasemmalta puolelta 
+Delete | Korjausnäppäin | Poistaa kirjaimen kursorin oikealta puolelta
+Space(bar) | Välilyönti | Tyhjä väli tai pelkkä aksenttimerkki
+Tabulator (tab) | Sarkausnäppäin (sarkain) | Tyhjää, esim 4 väliä
+Tilde | Tilde, nasaali, liudentuma | `~`-merkki 
+Upper mark | Hattu | `^`-merkki
+Back tick | Accent grav | `-merkki Markdown: koodin alku ja loppu
+Tick | Accent equ | `´`-merkki
+Slash | Kauttaviiva |  `/`-merkki
+Back slash | Kenoviiva | `\`-merkki
+
+### Harjoit1
+Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä taulukko, johon tulee 3 saraketta: Nimi suomeksi ,Nimi englanniksi ja Symboli sekä näppäinkomento. Näppäinkomennot koodina (harmaalla pohjalla).
+
+| Suomi | Englanti | Symboli sekä näppäinkomento |
+|---|---|---|
+Kaarisulkeet | Arch brackets | `()`-merkki
+Hakasulkeet | Square brackets | `[]^-merkki
+Aaltosulkeet | Braces | `{}`-merkki
+Kulmasulkeet | Angle brackets | `〈 〉`-merkki
