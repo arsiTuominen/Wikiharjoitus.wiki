@@ -118,5 +118,7 @@ elif onko_kelvollinen == False and kelvollinen_salasana == False and onko_kelvol
     print("Käytäjätunnus väärin.")
 
 #Tehtävä 7
-![image](https://github.com/user-attachments/assets/b7a6bdd3-5dbb-4df6-b477-ae74297ed0fe)
 ```
+
+
+![image](https://github.com/user-attachments/assets/71eed049-59f9-481b-8d5a-7d232192a921)
